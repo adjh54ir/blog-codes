@@ -37,6 +37,21 @@
 | spring-boot3-security         | spring-boot-security 3.x + jjwt 라이브러리를 활용하여 ‘jwt 기반 로그인 수행 및 리소스 접근’을 구현한 API 서버 프로젝트입니다.        |
 | spring-boot-mail              | spring-boot-mail 라이브러리를 활용하여 SMPT를 활용하여 메일을 전송하는 API 서버 프로젝트입니다.                                      |
 | spring-boot-swagger           | spring-boot 환경에서 Swagger 라이브러리를 활용하여 RESTful 웹 서비스를 설계, 구축, 문서화를 관리하는 API 서버 프로젝트입니다.        |
+| spring-boot-dotenv            | dotenv-java 라이브러리를 활용하여 .env 파일을 불러오는 방법을 구성한 프로젝트입니다. |
+| spring-boot-external-network  | RestTemplate, WebClient, Open Feign 으로 외부 통신을 하는 방법을 구성한 프로젝트입니다. |
+| spring-boot-redis             | Redis 기반 API 서버에서 Redis를 동작하는 예시를 구성한 프로젝트입니다. |
+| spring-boot-kafka             | spring-kafka 라이브러리를 활용한 Kafka 생성자(Producer)를 구성한 프로젝트입니다. |
+| spring-boot-kafka-consumer    | spring-kafka 라이브러리를 활용한 Kafka 소비자(Consumer)를 구성한 프로젝트입니다. |
+| spring-boot-webflux           | Spring WebFlux를 활용한 반응형 프로그래밍 예시를 구성한 프로젝트입니다. |
+| spring-boot-reactive-websocket | Spring WebFlux 기반의 반응형 웹 소켓 예시 프로젝트입니다. |
+| spring-boot-keycloak          | Keycloak 인증 서버와 연동하는 Spring Boot 예시 프로젝트입니다. |
+| spring-boot-keycloak-sub      | Keycloak 인증 서버와 연동하는 Spring Boot 보조 서버 예시 프로젝트입니다. |
+| spring-boot3-security-oauth2  | Spring Security 3.x 기반 OAuth2 로그인 예시 프로젝트입니다. |
+| spring-boot3-vault            | Spring Cloud Vault 로 KV·Database 시크릿을 불러오는 예시 프로젝트입니다. |
+| spring-boot4-init             | Spring Boot 4 초기 구성 예시 프로젝트입니다. |
+| spring-boot-excel-poi         | Apache POI 라이브러리를 활용한 엑셀 처리 예시 프로젝트입니다. |
+| kotlin-spring-boot-form       | Kotlin 언어를 기반으로 Spring Boot 를 활용한 form 프로젝트입니다. |
+| react-app-keycloak            | React 기반의 Keycloak 로그인 클라이언트 예시 프로젝트입니다. |
 |                               |                                                                                                                                      |
 | node-wss-server               | Node 기반의 PM2 + Redis + Socket.io 라이브러리를 이용한 ‘소켓 서버’를 구성한 프로젝트입니다.                                         |
 | react-chatting                | Node + React 기반의 Socket.io-client, Stomp 라이브러리를 이용한 ‘채팅 시스템’을 구성한 프로젝트입니다.                               |
